@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Self-Care Home Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#e31651",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#211115",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #1A05A2 0%, #8F0177 35%, #DE1A58 70%, #F67D31 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased">
+<!-- Main Container (Mobile Form Factor) -->
+<div class="relative mx-auto min-h-screen max-w-[430px] bg-white dark:bg-background-dark shadow-2xl flex flex-col overflow-hidden">
+<!-- Header -->
+<header class="sticky top-0 z-50 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md px-4 pt-6 pb-2">
+<div class="flex items-center justify-between mb-4">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">menu</span>
+<h1 class="text-xl font-bold tracking-tight text-primary">Self-Care</h1>
+<div class="relative">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">shopping_bag</span>
+<span class="absolute -top-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full bg-primary text-[10px] text-white">2</span>
+</div>
+</div>
+<!-- Search Bar -->
+<div class="relative mb-4">
+<div class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none">
+<span class="material-symbols-outlined text-slate-400 text-xl">search</span>
+</div>
+<input class="block w-full rounded-xl border-none bg-slate-100 dark:bg-slate-800 py-3 pl-10 pr-4 text-sm focus:ring-2 focus:ring-primary/50" placeholder="Search skincare, wellness..." type="text"/>
+</div>
+<!-- Category Chips -->
+<div class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide">
+<button class="flex shrink-0 items-center justify-center rounded-full bg-primary px-5 py-2 text-sm font-semibold text-white">All</button>
+<button class="flex shrink-0 items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 px-5 py-2 text-sm font-medium hover:bg-primary/10">Skincare</button>
+<button class="flex shrink-0 items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 px-5 py-2 text-sm font-medium hover:bg-primary/10">Wellness</button>
+<button class="flex shrink-0 items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 px-5 py-2 text-sm font-medium hover:bg-primary/10">Fragrance</button>
+<button class="flex shrink-0 items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 px-5 py-2 text-sm font-medium hover:bg-primary/10">Bath</button>
+</div>
+</header>
+<!-- Main Content Scroll Area -->
+<main class="flex-1 overflow-y-auto pb-24">
+<!-- Hero Section -->
+<section class="px-4 py-4">
+<div class="hero-gradient relative overflow-hidden rounded-3xl p-6 text-white min-h-[220px] flex flex-col justify-end">
+<div class="relative z-10">
+<span class="inline-block rounded-full bg-white/20 px-3 py-1 text-[10px] font-bold uppercase tracking-wider backdrop-blur-sm">Limited Edition</span>
+<h2 class="mt-2 text-2xl font-bold leading-tight">Empower Your Glow</h2>
+<p class="mt-1 text-sm text-white/80">Celebrating International Women's Day with curated self-care rituals.</p>
+<button class="mt-4 rounded-lg bg-white px-4 py-2 text-sm font-bold text-primary shadow-lg">Shop Now</button>
+</div>
+<!-- Abstract Shape Overlay -->
+<div class="absolute -right-10 -top-10 h-40 w-40 rounded-full bg-white/10 blur-3xl"></div>
+</div>
+</section>
+<!-- Featured Section -->
+<section class="mt-6">
+<div class="flex items-center justify-between px-4 mb-4">
+<h3 class="text-lg font-bold">Featured for Women's Day</h3>
+<button class="text-xs font-semibold text-primary">View All</button>
+</div>
+<div class="flex gap-4 overflow-x-auto px-4 pb-4 scrollbar-hide">
+<!-- Featured Product Card 1 -->
+<div class="min-w-[280px] group">
+<div class="relative aspect-[4/5] overflow-hidden rounded-2xl bg-slate-100">
+<img class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Premium facial serum in an amber glass bottle" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA38y5mvJFMa7rYGKQ_xf9Ma-YgVeux1WxnKBlBHXFy9B2Br1ob6WM7uwAirHf3ggBWR2zBIqZK3CjrE5yeo9xyeRZ6ecpcTI0QSMNw04KYZkb2lWBigftHIZotiiY-E_KI6H_5906NLzaVIvr2yDAcdU_KxerOjh4KGZte5KCInXji_r3XsF2tY_CipT-9N0lMJDOZ4TsVnYU2AnSVRc1HqznFwHw_gm-uyC_zZn_M0DRTnP7SDY-Y0sMiwLsb0ZrOXWwzt-9Ff4w"/>
+<button class="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full bg-white/80 backdrop-blur-sm">
+<span class="material-symbols-outlined text-primary text-xl">heart_plus</span>
+</button>
+</div>
+<div class="mt-3">
+<p class="text-xs font-semibold text-slate-500 uppercase tracking-tighter">Serums &amp; Oils</p>
+<h4 class="text-base font-bold">Radiance Midnight Elixir</h4>
+<p class="text-primary font-bold">$48.00</p>
+</div>
+</div>
+<!-- Featured Product Card 2 -->
+<div class="min-w-[280px] group">
+<div class="relative aspect-[4/5] overflow-hidden rounded-2xl bg-slate-100">
+<img class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Luxury scented candle with golden wick" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqDYnSncBJ38hsgoi2m9_i6jPEXybV-OErqRDHsLMJKsbFvDtqQQgxyUUBhL_HegvLhcA5DjDfU-Pkp45DlhPyxjE29xQyYPSqlTKK9MHleIuaBCZy-aAz7UdZE74Kye8N5PW4DKxC0yEcOAmXFeX3kREtzRX2d0tWLB_LAiwZxoB9O2YWNo3XV4KsNWI0QeIDrYa4AzbTOEfxVDDfAcMFsGzLIpPjbhrtnQdevRYd6FoOO6LnlCKrouagq24H1gaXT6en7605WFA"/>
+<button class="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full bg-white/80 backdrop-blur-sm">
+<span class="material-symbols-outlined text-primary text-xl">heart_plus</span>
+</button>
+</div>
+<div class="mt-3">
+<p class="text-xs font-semibold text-slate-500 uppercase tracking-tighter">Aromatherapy</p>
+<h4 class="text-base font-bold">Zen Spirit Soy Candle</h4>
+<p class="text-primary font-bold">$34.00</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Best Sellers Grid -->
+<section class="mt-6 px-4">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-lg font-bold">Best Sellers</h3>
+<button class="text-xs font-semibold text-primary">View All</button>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<!-- Item 1 -->
+<div class="rounded-2xl border border-slate-100 dark:border-slate-800 p-3 bg-white dark:bg-slate-900 shadow-sm">
+<div class="aspect-square w-full overflow-hidden rounded-xl bg-slate-50 mb-3">
+<img class="h-full w-full object-cover" data-alt="Natural skin moisturizing cream jar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBC3JLp0jReMZ_O1vw4ihK-S3CO0ziTynTUoF6NWTMixApa2VrbPkhK2wAqUXJ4qBv473Vm0Qj4g4NyK53e-_tMUEA4D56TPHHY7VGGilkaaDBxS5JfXkj2qkaV0w-np0NqyHKlAnTqYa8tJCoj9_NFCi-DwqAq97VjcPag_kDHTTscxvls7rX3uCB7QTylsMz1uqp8bnF7ngq0HjFoUCTH_mWju-5b7I15o8NjruCwNlJsb0VU43YhWIVjkp50xpvCx_O9_9hAZbo"/>
+</div>
+<p class="text-[10px] font-bold text-primary/60 uppercase">Face Care</p>
+<h5 class="text-sm font-bold truncate">Silk Dew Hydrator</h5>
+<div class="mt-1 flex items-center justify-between">
+<span class="text-sm font-bold">$22.00</span>
+<span class="material-symbols-outlined text-primary text-lg">add_circle</span>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="rounded-2xl border border-slate-100 dark:border-slate-800 p-3 bg-white dark:bg-slate-900 shadow-sm">
+<div class="aspect-square w-full overflow-hidden rounded-xl bg-slate-50 mb-3">
+<img class="h-full w-full object-cover" data-alt="Refreshing floral perfume bottle" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCm7ZwsN9mtdzanf5M4IxgQ1kgztvGosHX9U0BcIxT-hkzwpLhKZeamVLmrXsPwOvoxtRx7D3Oih_XgkbrRj2oPqbvgOsXGzUhNSUvHDT-nNzg6-kd9aXmJdQm-cgBPaCNEGSMtsZNceoUMN4mdeKZaKBWQir-qALchvvdUe3Gr3_BQbUXGo71v_t248iMqSjKKUW8M4rt6frFOkWxYvdvDmdONlWJsapgL46ZqAi33sj04olhNUpcFA3LHt8yKPTYQzZHEQvuOLQA"/>
+</div>
+<p class="text-[10px] font-bold text-primary/60 uppercase">Fragrance</p>
+<h5 class="text-sm font-bold truncate">Velvet Rose Mist</h5>
+<div class="mt-1 flex items-center justify-between">
+<span class="text-sm font-bold">$65.00</span>
+<span class="material-symbols-outlined text-primary text-lg">add_circle</span>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="rounded-2xl border border-slate-100 dark:border-slate-800 p-3 bg-white dark:bg-slate-900 shadow-sm">
+<div class="aspect-square w-full overflow-hidden rounded-xl bg-slate-50 mb-3">
+<img class="h-full w-full object-cover" data-alt="Aromatherapy essential oil dropper" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCs4Yebg9zV8DnfoE49RrljHOx7m1zKeGny6Rm25RUPyKTX4ou2-52uf_Zw0aG_hgpQ7frr7fXSQl68guJXd-bdEbbza_2cp4k2d6BG8El0MNg16PfY3UlxpfBq8m4zkQqfnStGKXS9KEts08SfpL_8q4Ol_vxr6ecsM1lcPlDwqzjqxPwwcKXfPEp-ilS84Q67iMdo1cStr_JI1ymAjveav0SidGO1kPhwgpHeQHAmMqdI519XOvAcwViFz0m9ilkzWeIAwSfiJ-w"/>
+</div>
+<p class="text-[10px] font-bold text-primary/60 uppercase">Wellness</p>
+<h5 class="text-sm font-bold truncate">Calm Essence Oil</h5>
+<div class="mt-1 flex items-center justify-between">
+<span class="text-sm font-bold">$18.00</span>
+<span class="material-symbols-outlined text-primary text-lg">add_circle</span>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="rounded-2xl border border-slate-100 dark:border-slate-800 p-3 bg-white dark:bg-slate-900 shadow-sm">
+<div class="aspect-square w-full overflow-hidden rounded-xl bg-slate-50 mb-3">
+<img class="h-full w-full object-cover" data-alt="Gentle cleansing face wash tube" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAl02a5QdS3j12MUBxzrDdDMqQWSxCKKwqAGk_GWXMw3QIDByZ95soWPskxDaPCV5rQ9In3tviuk8XIsfpgGCtsKUBSu1t-6a0P4-JdYsO2rK1YEW7VJeVf3XMw1hCZgQ9SqgufAfRt4Kdp9xw9G3sIp5pk7IZjw0ntmvaxaTFRkYFnax16pA4UrMN9-q3_ufV12KdCcYMfbinYUQr5nT4fU97dtxbSZ7kJUw7IJnP86YMtuRAp_6AdUeP0rIb5oq2hKi5OP0Qe7oM"/>
+</div>
+<p class="text-[10px] font-bold text-primary/60 uppercase">Face Care</p>
+<h5 class="text-sm font-bold truncate">Purifying Cleanser</h5>
+<div class="mt-1 flex items-center justify-between">
+<span class="text-sm font-bold">$28.00</span>
+<span class="material-symbols-outlined text-primary text-lg">add_circle</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="absolute bottom-0 left-0 right-0 z-50 flex items-center justify-around border-t border-slate-100 dark:border-slate-800 bg-white/95 dark:bg-background-dark/95 backdrop-blur-lg px-6 pb-8 pt-3">
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined fill-1">home</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">explore</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">Explore</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">favorite</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">Wishlist</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">Profile</span>
+</a>
+</nav>
+<!-- iOS Home Indicator -->
+<div class="absolute bottom-1 left-1/2 h-1.5 w-32 -translate-x-1/2 rounded-full bg-slate-200 dark:bg-slate-800"></div>
+</div>
+</body></html>

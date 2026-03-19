@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Shopping Cart</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#e31651",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#211115",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .checkout-gradient {
+            background: linear-gradient(135deg, #DE1A58 0%, #F67D31 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<div class="relative flex h-screen max-w-md mx-auto flex-col bg-background-light dark:bg-background-dark overflow-hidden">
+<!-- Header -->
+<div class="flex items-center bg-white/80 dark:bg-background-dark/80 backdrop-blur-md sticky top-0 z-10 p-4 justify-between border-b border-primary/10">
+<div class="text-slate-900 dark:text-slate-100 flex size-10 items-center justify-center rounded-full hover:bg-primary/10 cursor-pointer">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center">My Cart</h2>
+<div class="flex w-10 items-center justify-end">
+<button class="flex cursor-pointer items-center justify-center rounded-full h-10 w-10 bg-transparent text-slate-900 dark:text-slate-100 hover:bg-primary/10">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+</div>
+<!-- Scrollable Content -->
+<div class="flex-1 overflow-y-auto p-4 space-y-4">
+<!-- Promo Banner -->
+<div class="checkout-gradient p-4 rounded-xl text-white flex items-center justify-between shadow-lg shadow-primary/20">
+<div>
+<p class="text-xs font-bold uppercase tracking-widest opacity-90">International Women's Day</p>
+<p class="text-lg font-bold">20% Off Self-Care</p>
+</div>
+<span class="material-symbols-outlined text-3xl">auto_awesome</span>
+</div>
+<!-- Cart Items -->
+<div class="flex flex-col gap-3">
+<!-- Item 1 -->
+<div class="flex items-center gap-4 bg-white dark:bg-slate-800/50 p-3 rounded-xl shadow-sm border border-primary/5">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-20 shrink-0" data-alt="Luxury organic silk pink sleep eye mask" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDyn3LPgeFXFrYiLt1eAfG2d81wJCn7yJShes4myxSAV22Ina_hg-bWC5l6oxJiaCHroo9_-2SX1P7wM2i3KyXN9Vw0-CFr0TqUvQVQ6EMKKOqTgmgurmSWUOjQaOrWfjutfhP6eBmwRStlvdc2B_IHG1WwOfO537LK4b48SDVFv9br6Ts3o-Bs_1WHYMexEmnXFCpidicu2jlxRdsR5YzkJWLmqNPGlMTMQxhiXChQdUbqwLr7ewifqYknyZ3yEf7FzVBhbHoOQ_I");'></div>
+<div class="flex flex-col flex-1 gap-1">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold leading-tight line-clamp-1">Organic Silk Eye Mask</p>
+<p class="text-primary text-sm font-semibold">$25.00</p>
+<div class="flex items-center justify-between mt-1">
+<div class="flex items-center gap-3 bg-background-light dark:bg-slate-700 rounded-full px-2 py-1">
+<button class="text-slate-900 dark:text-slate-100 flex h-6 w-6 items-center justify-center rounded-full hover:bg-white dark:hover:bg-slate-600 shadow-sm transition-colors">
+<span class="material-symbols-outlined text-sm">remove</span>
+</button>
+<span class="text-sm font-bold w-4 text-center">1</span>
+<button class="text-slate-900 dark:text-slate-100 flex h-6 w-6 items-center justify-center rounded-full hover:bg-white dark:hover:bg-slate-600 shadow-sm transition-colors">
+<span class="material-symbols-outlined text-sm">add</span>
+</button>
+</div>
+<button class="text-slate-400 hover:text-primary">
+<span class="material-symbols-outlined text-sm">favorite</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex items-center gap-4 bg-white dark:bg-slate-800/50 p-3 rounded-xl shadow-sm border border-primary/5">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-20 shrink-0" data-alt="Rose quartz facial roller on marble surface" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAHSeDwKU5JSy7jdp6SRqtnCpFsK5PGj7peKBc1Q4UjO26jBHzESiC6pyXefAGMgfH_gR4lKwxuI-8QYVzDPULDen7O-P_GnXn3MEnWJTxahvlqzgeyUWpwY82afQqPo3RHse5jFIvWbFvw8YMyu1RTWdsp2MsFM9rom4n44GA9suc_pMarI-KhpwsnXxxrejb62PgOTd3JIJ88IXr-Z42poaxzq44tqeJ3i8Be-cZd6kxO-8yyQ-X12e32hM0l_CKqpmFwiyRMHw8");'></div>
+<div class="flex flex-col flex-1 gap-1">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold leading-tight line-clamp-1">Rose Quartz Roller</p>
+<p class="text-primary text-sm font-semibold">$32.00</p>
+<div class="flex items-center justify-between mt-1">
+<div class="flex items-center gap-3 bg-background-light dark:bg-slate-700 rounded-full px-2 py-1">
+<button class="text-slate-900 dark:text-slate-100 flex h-6 w-6 items-center justify-center rounded-full hover:bg-white dark:hover:bg-slate-600 shadow-sm transition-colors">
+<span class="material-symbols-outlined text-sm">remove</span>
+</button>
+<span class="text-sm font-bold w-4 text-center">1</span>
+<button class="text-slate-900 dark:text-slate-100 flex h-6 w-6 items-center justify-center rounded-full hover:bg-white dark:hover:bg-slate-600 shadow-sm transition-colors">
+<span class="material-symbols-outlined text-sm">add</span>
+</button>
+</div>
+<button class="text-slate-400 hover:text-primary">
+<span class="material-symbols-outlined text-sm">favorite</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="flex items-center gap-4 bg-white dark:bg-slate-800/50 p-3 rounded-xl shadow-sm border border-primary/5">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-20 shrink-0" data-alt="Aromatic lavender bath bomb set" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDpamHW5LChN1TCnZO3nDq0voIk8oVwN6uP6rJZmABV23jLd2aYKXGRpoEpHlnbI-Ut0VUt7n7En8sAjDIcncB0clgbjyceptIS3J_tQtYLIc0DImYVkxO6krSF88dNaDBqhi0OGvfF4VsU5nmfqvQ4OCX4kFo8FgxyNrJQqfVRL9prd4Ws-IGssy7NQz1RtsDo0i9aUKq0UcnDtsQnIBUqebE9ROhoOZByMx3IL08GIOmzjOkbFpDJ1Bnl_EjJd39NTBAx_il4aoo");'></div>
+<div class="flex flex-col flex-1 gap-1">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold leading-tight line-clamp-1">Lavender Bath Bombs</p>
+<p class="text-primary text-sm font-semibold">$18.00</p>
+<div class="flex items-center justify-between mt-1">
+<div class="flex items-center gap-3 bg-background-light dark:bg-slate-700 rounded-full px-2 py-1">
+<button class="text-slate-900 dark:text-slate-100 flex h-6 w-6 items-center justify-center rounded-full hover:bg-white dark:hover:bg-slate-600 shadow-sm transition-colors">
+<span class="material-symbols-outlined text-sm">remove</span>
+</button>
+<span class="text-sm font-bold w-4 text-center">2</span>
+<button class="text-slate-900 dark:text-slate-100 flex h-6 w-6 items-center justify-center rounded-full hover:bg-white dark:hover:bg-slate-600 shadow-sm transition-colors">
+<span class="material-symbols-outlined text-sm">add</span>
+</button>
+</div>
+<button class="text-slate-400 hover:text-primary">
+<span class="material-symbols-outlined text-sm">favorite</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Free Shipping Progress -->
+<div class="p-4 bg-white dark:bg-slate-800/50 rounded-xl border border-primary/5">
+<div class="flex justify-between text-xs font-bold mb-2">
+<span class="text-slate-600 dark:text-slate-400">Progress to free shipping</span>
+<span class="text-primary">$7.00 left</span>
+</div>
+<div class="w-full bg-background-light dark:bg-slate-700 h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[85%] rounded-full"></div>
+</div>
+</div>
+</div>
+<!-- Sticky Footer Summary & Nav -->
+<div class="bg-white dark:bg-background-dark border-t border-primary/10 pt-4 pb-0">
+<!-- Summary Section -->
+<div class="px-6 space-y-2 mb-4">
+<div class="flex justify-between text-sm text-slate-600 dark:text-slate-400">
+<span>Subtotal</span>
+<span>$93.00</span>
+</div>
+<div class="flex justify-between text-sm text-slate-600 dark:text-slate-400">
+<span>Shipping</span>
+<span>$5.00</span>
+</div>
+<div class="flex justify-between text-lg font-bold text-slate-900 dark:text-slate-100 pt-2 border-t border-dashed border-primary/10">
+<span>Total</span>
+<span>$98.00</span>
+</div>
+<button class="w-full checkout-gradient text-white py-4 rounded-xl font-bold text-base mt-4 shadow-lg shadow-primary/30 flex items-center justify-center gap-2">
+                    Checkout Now
+                    <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<!-- Bottom Navigation -->
+<div class="flex gap-2 bg-white dark:bg-slate-900 px-4 pb-6 pt-2 border-t border-primary/5">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-[10px] font-medium leading-normal tracking-wide">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">grid_view</span>
+<p class="text-[10px] font-medium leading-normal tracking-wide">Browse</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined fill-1">shopping_bag</span>
+<p class="text-[10px] font-bold leading-normal tracking-wide">Cart</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">favorite</span>
+<p class="text-[10px] font-medium leading-normal tracking-wide">Wishlist</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-[10px] font-medium leading-normal tracking-wide">Profile</p>
+</a>
+</div>
+</div>
+</div>
+</body></html>
